@@ -2,7 +2,9 @@
 
 A native macOS menu bar app for viewing and editing your project's `.env` and `.gitignore` files—without opening a code editor or dropping into vim.
 
-Built by [Machines Readable](https://mreadable.com/) for the way you ship now: you barely open source code anymore, yet you still need fast, safe access to environment variables and `.gitignore` rules.
+Built by [Machines Readable](https://machinesreadable.com/) for the way you ship now: you barely open source code anymore, yet you still need fast, safe access to environment variables and `.gitignore` rules.
+
+**[dotkeep.app](https://dotkeep.app/)** · **[Latest Release](../../releases)** · **[Machines Readable](https://machinesreadable.com/)**
 
 ![Dotkeep in Soft dark mode](screenshots/dotkeep-dark.png)
 
