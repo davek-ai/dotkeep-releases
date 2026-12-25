@@ -6,7 +6,7 @@ Built by [Machines Readable](https://machinesreadable.com/) for the way you ship
 
 **[dotkeep.app](https://dotkeep.app/)** · **[Latest Release](../../releases)** · **[Machines Readable](https://machinesreadable.com/)**
 
-![Dotkeep in Soft dark mode](screenshots/dotkeep-dark.png)
+![Dotkeep main panel](screenshots/dotkeep-main.png)
 
 ---
 
@@ -57,7 +57,7 @@ Dotkeep watches your chosen root folder (default `~/Documents/src`) and ranks pr
 - **Format-preserving:** Comments, ordering, quoting, `export` prefixes, line endings, and file permissions are preserved untouched.
 - **Git protection:** Flags missing `.gitignore` files, unignored `.env` files, staged secrets, and committed env files—with one-click fixes right from the banner, plus an inline `.gitignore` editor tab.
 
-![Dotkeep in Light mode with Git protection banner](screenshots/dotkeep-light.png)
+![Dotkeep Git protection warning banner](screenshots/dotkeep-git-guard.png)
 
 ### Production warnings & side-by-side Compare
 - Files like `.env.production` or `.env.prod` get a red tab and warning banner.
