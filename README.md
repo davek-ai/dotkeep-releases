@@ -14,7 +14,27 @@ Built by [Machines Readable](https://machinesreadable.com/) for the way you ship
 
 **Requirements:** macOS 15.7 or later.
 
-1. Download the latest release (`.dmg` or `.zip`) from the **[Releases](../../releases)** page.
+### Homebrew (recommended)
+
+```bash
+brew install davek-ai/tap/dotkeep
+```
+
+**Update:**
+
+```bash
+brew upgrade --cask dotkeep
+```
+
+**Uninstall:**
+
+```bash
+brew uninstall --cask dotkeep
+```
+
+### Direct download
+
+1. Download the latest release (`.dmg` or `.zip`) from the **[latest release](https://github.com/davek-ai/dotkeep-releases/releases/latest)** page.
 2. Drag **Dotkeep.app** into your **Applications** folder.
 3. Open **Dotkeep**. It launches into your menu bar as a ghost icon and opens its panel automatically.
 4. When macOS prompts for folder access, allow access to your projects folder (defaults to `~/Documents/src`; you can change it anytime).
