@@ -1,4 +1,4 @@
-# Dotkeep
+# DotKeep
 
 A native macOS menu bar app for viewing and editing your project's `.env` and `.gitignore` files—without opening a code editor or dropping into vim.
 
